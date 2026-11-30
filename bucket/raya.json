@@ -10,7 +10,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/riptide-compute/raya/releases/download/v0.4.0/raya-0.4.0-windows-x64.zip",
-            "hash": "076f2145d189e8334691749e76d5b95559d3cc850d17c4cb1b0668d3b64c90f7"
+            "hash": "2d7fe026b15cdf64e6ff1e62be448b05aca8980ad3a7e1bb8733b68f9b34a322"
         }
     },
     "extract_dir": "raya-sdk",
