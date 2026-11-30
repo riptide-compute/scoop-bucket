@@ -10,10 +10,10 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/riptide-compute/raya/releases/download/v0.4.0/raya-0.4.0-windows-x64.zip",
-            "hash": "43d813da3c650e760e0ecaf6005aa1bdc49e203449830617d3c855210dca5666"
+            "hash": "076f2145d189e8334691749e76d5b95559d3cc850d17c4cb1b0668d3b64c90f7"
         }
     },
-    "extract_dir": "dart-sdk",
+    "extract_dir": "raya-sdk",
     "bin": "bin\\raya.exe",
     "env_add_path": "bin",
     "post_install": [
