@@ -14,6 +14,6 @@ raya create hello; cd hello; raya run
 ```
 
 Without Scoop: `irm https://riptidecompute.com/install.ps1 | iex`, the `RayaSetup` installer from the
-[Raya releases](https://github.com/riptide-compute/raya/releases), or `winget install Riptide.Raya` (once it's in winget).
+[Raya downloads](https://riptidecompute.com/downloads/), or `winget install Riptide.Raya` (once it's in winget).
 
 Docs: https://riptidecompute.com/raya
