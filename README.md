@@ -1,5 +1,7 @@
 # Riptide's Scoop bucket
 
+> **Deprecated (9 December 2026).** Raya, Riptorch and the Riptide SDK are now available by licence or invitation: https://riptidecompute.com/access. Versions already installed keep working; this repository gets no new versions.
+
 ```powershell
 scoop bucket add riptide https://github.com/riptide-compute/scoop-bucket
 scoop install riptide/raya
